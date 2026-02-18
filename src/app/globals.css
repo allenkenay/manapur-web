@@ -1,0 +1,58 @@
+/* Animaciones de salida para el modal de imagen */
+.animate-fadeOut {
+  animation: fadeOutBg 0.3s ease;
+}
+.animate-modalOut {
+  animation: modalOut 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+@keyframes fadeOutBg {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+@keyframes modalOut {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.95); }
+}
+/* Animaciones para el modal de imagen */
+.animate-fadeIn {
+  animation: fadeInBg 0.3s ease;
+}
+.animate-modalIn {
+  animation: modalIn 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+@keyframes fadeInBg {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+@import "tailwindcss";
+
+/* Paleta MANAPUR */
+:root {
+  --manapur-1: #2d3036;
+  --manapur-2: #27292a;
+  --manapur-accent: #ba6a2f;
+  --manapur-white: #ffffff;
+  --background: var(--manapur-white);
+  --foreground: var(--manapur-1);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #171717;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}

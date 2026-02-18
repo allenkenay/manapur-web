@@ -1,0 +1,8 @@
+# SSH Key Info
+
+Clave privada/passphrase: F9v!qT7#Lx2@Rm8$Zp4^Ns6&Ka1*Wd
+
+Tipo: RSA
+Nombre de clave: id_rsa
+
+Recomendación: Guarda este archivo en un lugar seguro. No compartas la clave privada ni el passphrase con nadie.
